@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#071b3a" />
+    <meta
+      name="description"
+      content="Browse frozen poultry, meat, seafood and other frozen foods from Pink Lion Global Links Company Limited. Order through WhatsApp."
+    />
+    <title>Shop Frozen Foods | Pink Lion Global Links Company Limited</title>
+    <link rel="icon" href="assets/images/logo.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <style>
+      .shop-page-hero {
+        background:
+          linear-gradient(105deg, rgba(7, 27, 58, 0.97), rgba(7, 27, 58, 0.75)),
+          url("assets/images/hero-frozen-food.png") center/cover;
+        color: #fff;
+        padding: 62px 0;
+      }
+      .shop-page-hero h1 {
+        font-size: clamp(34px, 5vw, 54px);
+        margin-bottom: 12px;
+      }
+      .shop-page-hero p {
+        color: #dce5f0;
+        max-width: 640px;
+        margin: 0;
+      }
+      .shop-breadcrumb {
+        font-size: 12px;
+        color: #d9e0eb;
+        margin-bottom: 18px;
+      }
+      .shop-breadcrumb a {
+        color: #ff6a99;
+      }
+      .shop-page-content {
+        padding-top: 44px;
+      }
+      .shop-aside-note {
+        background: #fff;
+        border: 1px solid var(--line);
+        border-left: 3px solid var(--pink);
+        border-radius: 8px;
+        padding: 15px 18px;
+        margin-top: 26px;
+        color: var(--muted);
+        font-size: 12px;
+      }
+      .shop-aside-note strong {
+        color: var(--navy);
+      }
+      @media (max-width: 760px) {
+        .shop-page-hero {
+          padding: 44px 0;
+        }
+        .shop-page-content {
+          padding-top: 35px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="topbar">
+      <div class="container topbar-inner">
+        <span>✦ Importing Excellence. Delivering Freshness.</span>
+        <div class="topbar-contact">
+          <span>⌖ Accra, Ghana</span
+          ><a href="tel:+233541946013">+233 541 946 013</a
+          ><a href="mailto:info@pinklionglobal.com">info@pinklionglobal.com</a>
+        </div>
+      </div>
+    </div>
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a class="brand" href="index.html" aria-label="Pink Lion home"
+          ><img
+            src="assets/images/logo.png"
+            alt="Pink Lion Global Links Company Limited logo"
+          /><span class="brand-name"
+            ><strong>PINK LION</strong
+            ><small>GLOBAL LINKS COMPANY LIMITED</small></span
+          ></a
+        >
+        <button
+          class="menu-toggle"
+          id="menuToggle"
+          aria-label="Open navigation"
+          aria-expanded="false"
+        >
+          <span></span><span></span><span></span>
+        </button>
+        <nav class="main-nav" id="mainNav">
+          <a href="index.html">Home</a><a href="index.html#about">About Us</a
+          ><a href="index.html#products">Our Products</a
+          ><a class="active" href="shop.html">Shop</a
+          ><a href="index.html#standards">Quality &amp; Standards</a
+          ><a href="index.html#contact">Contact</a
+          ><a class="nav-cta" href="index.html#contact"
+            >Enquire Now <span>→</span></a
+          >
+        </nav>
+      </div>
+    </header>
+    <main>
+      <section class="shop-page-hero">
+        <div class="container">
+          <div class="shop-breadcrumb">
+            <a href="index.html">Home</a> / Shop
+          </div>
+          <p class="eyebrow">PINK LION ONLINE SHOP</p>
+          <h1>
+            Find what you need.<br /><em style="color: #f42b70"
+              >Order with confidence.</em
+            >
+          </h1>
+          <p>
+            Browse our frozen food range, add your selections to an order and
+            send the details to our team through WhatsApp. We'll confirm
+            availability, final prices and delivery with you.
+          </p>
+        </div>
+      </section>
+      <section class="section shop-section shop-page-content" id="shop">
+        <div class="container">
+          <div class="section-heading">
+            <span></span>
+            <div>
+              <p class="eyebrow pink-text">BROWSE &amp; ORDER</p>
+              <h2>Our Product Catalogue</h2>
+              <p class="section-intro">
+                Select a category or search by product name. Add the items you
+                need to your order.
+              </p>
+            </div>
+            <span></span>
+          </div>
+          <div class="shop-tools">
+            <div class="filters" id="filters">
+              <button class="filter-btn active" data-filter="All">
+                All Products</button
+              ><button class="filter-btn" data-filter="Poultry">Poultry</button
+              ><button class="filter-btn" data-filter="Beef & Meat">
+                Beef &amp; Meat</button
+              ><button class="filter-btn" data-filter="Seafood">Seafood</button
+              ><button class="filter-btn" data-filter="Other Frozen Foods">
+                Other Frozen Foods
+              </button>
+            </div>
+            <label class="search-box"
+              ><span>⌕</span
+              ><input
+                id="productSearch"
+                type="search"
+                placeholder="Search products..."
+                aria-label="Search products"
+            /></label>
+          </div>
+          <div class="product-grid" id="productGrid" aria-live="polite"></div>
+          <div class="shop-aside-note">
+            <strong>How ordering works:</strong> No payment is made on this
+            website. Your selection is sent to Pink Lion through WhatsApp, where
+            our team will confirm stock, current pricing, order quantity and
+            delivery arrangements.
+          </div>
+        </div>
+      </section>
+      <section class="contact-section">
+        <div class="container contact-inner">
+          <div>
+            <p class="eyebrow">NEED A BULK QUOTE?</p>
+            <h2>Looking for larger quantities or regular supply?</h2>
+            <p>Contact our team for wholesale and distribution enquiries.</p>
+          </div>
+          <a
+            class="btn btn-pink"
+            id="contactWhatsApp"
+            href="#"
+            target="_blank"
+            rel="noopener"
+            >Enquire on WhatsApp <span>→</span></a
+          >
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <img src="assets/images/logo.png" alt="" />
+          <div>
+            <strong>PINK LION</strong><small>GLOBAL LINKS LIMITED</small>
+          </div>
+          <p>Global Goodness. Local Support.</p>
+        </div>
+        <div>
+          <h3>Quick Links</h3>
+          <a href="index.html">Home</a><a href="index.html#about">About Us</a
+          ><a href="index.html#products">Our Products</a
+          ><a href="shop.html">Shop</a>
+        </div>
+        <div>
+          <h3>Contact Us</h3>
+          <a href="tel:+233541946013">Call: +233 541 946 013</a
+          ><a href="https://wa.me/233530058818" target="_blank" rel="noopener"
+            >Ghana WhatsApp: +233 530 058 818</a
+          ><a href="https://wa.me/19292582039" target="_blank" rel="noopener"
+            >USA WhatsApp: +1 (929) 258-2039</a
+          ><a href="mailto:info@pinklionglobal.com">info@pinklionglobal.com</a
+          ><span>Accra, Ghana</span>
+        </div>
+        <div>
+          <h3>Order &amp; Enquiries</h3>
+          <p>Have a product or bulk order enquiry?</p>
+          <a
+            class="footer-wa"
+            id="footerWhatsApp"
+            href="#"
+            target="_blank"
+            rel="noopener"
+            >WhatsApp our team ↗</a
+          >
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <span
+          >© <span id="year"></span> Pink Lion Global Links Company Limited. All
+          rights reserved.</span
+        ><span>Quality · Trust · Global Reach</span>
+      </div>
+    </footer>
+    <button class="cart-fab" id="cartButton" aria-label="Open shopping cart">
+      <span>▣</span> Your Order <b id="cartCount">0</b>
+    </button>
+    <div class="cart-overlay" id="cartOverlay" aria-hidden="true">
+      <aside
+        class="cart-drawer"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="cartTitle"
+      >
+        <div class="cart-head">
+          <div>
+            <p class="eyebrow pink-text">YOUR SELECTION</p>
+            <h2 id="cartTitle">Order Summary</h2>
+          </div>
+          <button id="closeCart" class="close-cart" aria-label="Close cart">
+            ×
+          </button>
+        </div>
+        <div class="cart-items" id="cartItems"></div>
+        <div class="cart-bottom">
+          <div class="cart-total">
+            <span>Estimated subtotal</span
+            ><strong id="cartTotal">GHS 0.00</strong>
+          </div>
+          <p>
+            Final pricing, availability and delivery will be confirmed by our
+            team on WhatsApp.
+          </p>
+          <form id="orderForm">
+            <label
+              >Your name<input
+                id="customerName"
+                required
+                placeholder="Full name" /></label
+            ><label
+              >Phone number<input
+                id="customerPhone"
+                required
+                type="tel"
+                placeholder="e.g. 054 194 6013" /></label
+            ><label
+              >Delivery location<input
+                id="customerLocation"
+                required
+                placeholder="Town / area" /></label
+            ><button class="btn btn-pink order-submit" type="submit">
+              Send Order via WhatsApp <span>→</span>
+            </button>
+          </form>
+        </div>
+      </aside>
+    </div>
+    <script src="js/products.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
